@@ -49,9 +49,8 @@ Your first order of business should be to clone the fork you made of this reposi
 there and then copy over the datasets from the public space.
 
 ```
-trainXX ~$ cd /scratch/brown/trainXX
-trainXX ~$ mkdir data
-trainXX ~$ scp /home/glentner/public/datasets/... data/
+trainXX ~$ mkdir /scratch/brown/trainXX/data
+trainXX ~$ scp /home/glentner/public/datasets/fiadb/*.csv /scratch/brown/trainXX/data/
 ```
 
 <br>

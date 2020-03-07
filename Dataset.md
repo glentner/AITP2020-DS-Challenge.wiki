@@ -46,8 +46,11 @@ You can find all three tables as CSV files in a publicly accessible directory on
 Copy these files into your _scratch_ space!
 
 ```
-trainXX ~ $ mkdir /scratch/brown/trainXX/data
-trainXX ~ $ cp /home/glentner/public/datasets/fiadb/*csv /scratch/brown/trainXX/data/
+trainXX ~ $ wc -l /home/glentner/public/dataset/fiadb/*.csv
+    1694988 PLOT.csv
+       2678 SPECIES.csv
+   21950004 TREE.csv
+   23647670 total
 ```
 
 
