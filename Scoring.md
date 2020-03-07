@@ -1,17 +1,11 @@
-The winner of today's competition will be decided by a tallying of points
-awarded for completion (1), mastery (2), and excellence (3) in each of five
-stages. Further, additional points will be awarded for the observable presence
-of team work, presentation skills, and professionalism.
+The winner of today's competition will be decided by a tallying of points awarded
+for completion (1), mastery (2), and excellence (3) in each of five stages. Further,
+additional points will be awarded for the observable presence of team work, presentation
+skills, and professionalism.
 
 <br>
 
-Points
-------
-
-For each of the five stages as described on the [Challenge](Challenge) wiki
-page, the point breakdown is as follows.
-
-**Table 5:** Point system.
+**Table:** Point system.
 
 | Points  | Level          | Criteria                                           |
 |:--------|:---------------|:---------------------------------------------------|
