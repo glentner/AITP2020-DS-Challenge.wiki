@@ -46,7 +46,7 @@ You can find all three tables as CSV files in a publicly accessible directory on
 Copy these files into your _scratch_ space!
 
 ```
-trainXX ~ $ wc -l /home/glentner/public/dataset/fiadb/*.csv
+trainXX ~ $ wc -l /home/glentner/public/datasets/fiadb/*.csv
     1694988 PLOT.csv
        2678 SPECIES.csv
    21950004 TREE.csv
