@@ -30,7 +30,7 @@ all of the observations of specific trees. The _PLOT_ table contains meta-data r
 the plot areas where the tree specimens were observed. The _SPECIES_ table contains
 meta-data on the species of trees represented in the inventory.
 
-A complete [user guide](https://www.fia.fs.fed.us/library/database-documentation/current/ver60/FIADB%20User%20Guide%20P3_6-0-1_final.pdf) to the database is available via the forest service's
+A complete [user guide](https://www.fia.fs.fed.us/library/database-documentation/current/ver80/FIADB%20User%20Guide%20P2_8-0.pdf) to the database is available via the forest service's
 [website](https://www.fia.fs.fed.us). Detailed descriptions of the columns within each
 table, what they do/don't represent, and how they relate to other columns can be found in
 the user guide.
