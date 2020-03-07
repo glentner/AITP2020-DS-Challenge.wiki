@@ -8,7 +8,11 @@ points towards earning a total score. The challenge is otherwise largely open en
 
 ## Dataset
 
-_pending..._
+The data for this year's challenge comes from the _Forest Inventory and Analysis Database_.
+This database represents decades of detailed observations of trees in the United States.
+
+An overview of these data and the research being done in this area will be covered
+briefly at the beginning of the challenge by our faculty sponsor.
 
 For a full description of the dataset see the [Dataset](Dataset) wiki page.
 
