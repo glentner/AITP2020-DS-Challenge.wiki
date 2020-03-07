@@ -53,10 +53,10 @@ skills, and professionalism. For full details on how the scoring will work see t
 ## Resources
 
 This challenge includes access to Purdue's
-[Brown](https://www.rcac.purdue.edu/compute/brown) supercomputing cluster. Each team will
-be given a _trial_ account with a single node reservation. This not only provides the
-much needed resources necessary for working with datasets such as this but also puts all
-participants on a level playing field.
+[Brown](https://www.rcac.purdue.edu/compute/brown) supercomputing cluster. Each
+participant will be given a _trial_ account with a single node reservation. This not only
+provides the much needed resources necessary for working with datasets such as this but
+also puts all participants on a level playing field.
 
 For full details on the resources offered for this challenge and how to use them see the
 [Resources](Resources) wiki page.
