@@ -47,9 +47,8 @@ explanatory, framework for organizing your submission.
 Any _code_ that is used should be organized within that folder. The outputs generated
 by that code should be organized below that folder.
 
-<span style="background-color: pink !important;">Note: Do not commit large data
-files to Git, those should stay in your _Scratch_ space on the cluster. See
-[Resources](Resources).</span>
+**Note: Do not commit large data files to Git, those should stay in your _Scratch_ space
+on the cluster. See [Resources](Resources).**
 
 You should develop the story telling aspect of your work in markdown files within the
 _docs_ folder. It is expected that you will make use of these during your presentation.
@@ -77,10 +76,9 @@ AITP2020-DS-Challenge/
 └── outputs/...
 ```
 
-<span style="background-color: lightgreen;">Note: If you use Jupyter notebooks to do your
-work, these can be rendered by Github and it is acceptible to organize your submission
-entirely within the **docs** folder (with code and outputs inlined with your prose in the
-notebook.</span>
+*Note: If you use Jupyter notebooks to do your work, these can be rendered by Github and
+it is acceptible to organize your submission entirely within the **docs** folder (with
+code and outputs inlined with your prose in the notebook.*
 
 <br>
 
